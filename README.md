@@ -1,8 +1,3 @@
-<img width="760" height="75" alt="sun" src="https://files.catbox.moe/5wojte.jpg" />
-<img width="1200" height="664" alt="sun" src="https://files.catbox.moe/ft3yua.gif" />
+<img width="760" height="300" alt="sun" src="https://files.catbox.moe/p1xik2.webp" />
 
-<p> sign <a href="https://empire-duo.atabook.org/">atabook</a> !!!!!!!</p>
-
-            
-
-<a href="https://github.com/ScarsCahoots"><img width="135" height="22" alt="IMG_7123" src="https://files.catbox.moe/gp4w8b.webp" /></a> <a href="https://github.com/Cindercrestsglory"><img width="75" height="22" alt="IMG_7123" src="https://files.catbox.moe/i06epj.webp" /></a> <a href="https://en.wikipedia.org/wiki/Cocomelon"><img width="75" height="22" alt="IMG_7123" src="https://files.catbox.moe/rdvw62.webp" /></a><a href="https://github.com/bxk2vg3"><img width="75" height="22" alt="IMG_7123" src="https://files.catbox.moe/kgo6g0.webp" /> 
+<img align="left" width="200" height="300" alt="sun" src="https://files.catbox.moe/dlicax.webp" /> meow
