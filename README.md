@@ -1,3 +1,4 @@
+recommend viewing on pc
 <img align="center" width="760" height="200" alt="sun" src="https://files.catbox.moe/p1xik2.webp" />
 
 <img align="left" height="350" alt="sun" src="https://files.catbox.moe/bv8xie.png" /> 
